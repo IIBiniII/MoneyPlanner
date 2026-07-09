@@ -1,2 +1,4 @@
 PRIVATE/
 .env
+banque_cache.json
+__pycache__/
